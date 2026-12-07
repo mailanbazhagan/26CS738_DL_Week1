@@ -10,8 +10,6 @@
 - **Course Code:** 26CS738
 - **Course Title:** Deep Learning
 - **Programme:** M.Tech CSE
-- **Semester:** II
-- **Academic Year:** 2026–2027
 - **Laboratory Exercise:** 01
 - **Institution:** Amrita Vishwa Vidyapeetham
 - **School:** Amrita School of Computing, Coimbatore
@@ -25,7 +23,7 @@ To explore how a computer can learn patterns from examples and use the learned p
 The laboratory exercise was implemented using:
 
 - Python 3
-- Google Colab
+- Jupyter notebook
 - Pandas
 - Matplotlib
 - Scikit-learn
