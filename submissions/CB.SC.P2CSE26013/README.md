@@ -1,69 +1,92 @@
-# Lab 01 – Teaching a Machine to Learn
-**Name:** Kondapalli Sri Bhavana
-**RollNo:** CB.SC.P2CSE26013
-**Course:** 26CS738 – Deep Learning  
-**Programme:** M.Tech. Computer Science and Engineering  
-**Exercise:** Laboratory Exercise 1
+\# Lab 01 – Teaching a Machine to Learn
 
-## 1. Objective
 
-The objective of this laboratory exercise is to understand how a machine learning model learns patterns from data and uses those patterns to make predictions.
 
-## 2. Implementation
+\*\*Course:\*\* 26CS738 – Deep Learning  
 
-In this exercise, a Decision Tree Classifier was developed to predict student performance based on study hours and sleep hours.
+\*\*Student Roll Number:\*\* CB.SC.P2CSE26013 
 
-The implementation was completed using Python and the following libraries:
+\*\*Student Name:\*\* Kondapalli Sri Bhavana
 
-- Pandas – Dataset creation and manipulation.
-- Matplotlib – Data visualisation.
-- Scikit-learn – Decision Tree model training, prediction, and evaluation.
 
-## 3. Tasks Completed
 
-1. Created and inspected the student performance dataset.
-2. Visualised the relationship between study hours and sleep hours using a scatter plot.
-3. Developed and trained a Decision Tree Classification model.
-4. Visualised and interpreted the trained decision tree.
-5. Predicted performance categories for new student observations.
-6. Evaluated the model using training and testing datasets.
+\## Objective
 
-## 4. Experiments and Challenges
 
-The following experiments were performed:
 
-- Tested new combinations of study hours and sleep hours.
-- Modified the dataset by adding new observations.
-- Compared decision trees with different maximum depths.
-- Examined other factors that may influence student performance.
-- Investigated the limitations of training a model using a small dataset.
+To understand the basics of machine learning by training a Decision Tree Classifier to predict student performance using study hours and sleep hours.
 
-## 5. Key Observations
 
-- The Decision Tree model learned patterns from the training dataset.
-- Study hours and sleep hours were used as input features.
-- Performance was the target variable with Low, Medium, and High categories.
-- The model generated predictions for new observations.
-- Model evaluation demonstrated the importance of testing on unseen data.
-- A very small dataset may produce unreliable predictions and accuracy results.
 
-## 6. Tools and Technologies
+\## Dataset
 
-- Python
-- Google Colab
-- Pandas
-- Matplotlib
-- Scikit-learn
-- GitHub
 
-## 7. AI Assistance Disclosure
 
-ChatGPT was used to assist with understanding the laboratory instructions, generating and explaining Python code, and debugging.
+The experiment uses a dataset containing 10 student observations with the following features:
 
-The code and outputs were reviewed and executed in Google Colab. Dataset dimensions, data categories, model predictions, and evaluation outputs were checked to verify the implementation.
 
-## 8. Conclusion
 
-This laboratory exercise provided practical understanding of the basic machine learning workflow, including dataset preparation, visualisation, model training, prediction, and evaluation.
+\- Study\_Hours
 
-It helped demonstrate how a Decision Tree Classifier learns patterns from examples and uses them to make predictions.
+\- Sleep\_Hours
+
+\- Performance (Low, Medium, High)
+
+
+
+\## Tasks Performed
+
+
+
+1\. Created and inspected a Pandas DataFrame.
+
+2\. Visualised student performance using a scatter plot.
+
+3\. Trained a Decision Tree Classifier.
+
+4\. Visualised the decision tree and identified its root feature.
+
+5\. Predicted performance for new observations.
+
+6\. Evaluated the model using a train-test split and accuracy score.
+
+
+
+\## Hands-on Challenges
+
+
+
+\- Tested additional input combinations.
+
+\- Added two observations and retrained the model.
+
+\- Compared decision trees with maximum depths of 1, 2, and 3.
+
+\- Identified other factors affecting student performance.
+
+\- Discussed the limitations of using a small dataset.
+
+
+
+\## Conclusion
+
+
+
+This experiment helped me understand how a machine learning model learns patterns from training data and uses them to make predictions. I also understood the importance of testing models on unseen data and the limitations of using a small dataset.
+
+
+
+\## AI Assistance
+
+
+
+ChatGPT was used to understand the lab instructions, get coding guidance, and prepare explanations and observations. The notebook code and outputs were executed and checked.
+
+
+
+\## Files
+
+
+
+\- `Lab\_01.ipynb` – Completed Google Colab notebook with code, outputs, visualisations, challenges, and reflection answers.
+
