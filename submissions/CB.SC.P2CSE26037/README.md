@@ -18,5 +18,5 @@ The notebook compares predictions for new inputs, retrains after adding two obse
 ## AI assistance
 AI assistance helped draft and organize portions of the notebook, code, and explanations. I am responsible for reviewing, running, verifying, and understanding the submitted work.
 
-## Verification
-Before submission, run all notebook cells from top to bottom, verify the data and outputs, and confirm that the test set contains three observations. Record any additional checks actually performed.
+## Declaration
+I confirm that I understand the submitted implementation and can explain the code, experiments, visualizations, and results during the evaluation.
